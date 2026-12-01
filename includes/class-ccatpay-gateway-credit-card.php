@@ -33,20 +33,6 @@ class CCATPAY_Gateway_Credit_Card extends CCATPAY_Gateway_Abstract {
 	);
 
 	/**
-	 * Payment gateway instructions.
-	 *
-	 * @var string
-	 */
-	protected string $instructions;
-
-	/**
-	 * Whether the gateway is visible for non-admin users.
-	 *
-	 * @var boolean
-	 */
-	protected $hide_for_non_admin_users;
-
-	/**
 	 * Unique id for the gateway.
 	 *
 	 * @var string

@@ -69,6 +69,20 @@ abstract class CCATPAY_Gateway_Abstract extends WC_Payment_Gateway {
 	public $id = '';
 
 	/**
+	 * Payment gateway instructions.
+	 *
+	 * @var string
+	 */
+	public $instructions = '';
+
+	/**
+	 * Whether the gateway is visible for non-admin users.
+	 *
+	 * @var string|bool
+	 */
+	public $hide_for_non_admin_users;
+
+	/**
 	 * Constructor for the gateway.
 	 */
 	public function __construct() {

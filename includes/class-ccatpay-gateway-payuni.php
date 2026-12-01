@@ -22,21 +22,6 @@ require_once 'class-ccatpay-gateway-abstract.php';
  */
 class CCATPAY_Gateway_Payuni extends CCATPAY_Gateway_Abstract {
 
-
-	/**
-	 * Payment gateway instructions.
-	 *
-	 * @var string
-	 */
-	protected string $instructions;
-
-	/**
-	 * Whether the gateway is visible for non-admin users.
-	 *
-	 * @var boolean
-	 */
-	protected $hide_for_non_admin_users;
-
 	/**
 	 * Supports
 	 *

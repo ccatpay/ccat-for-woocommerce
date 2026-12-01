@@ -7,7 +7,7 @@ Tested up to: 7.1
 Requires PHP: 8.3
 WC requires at least: 9.8
 WC tested up to: 11.0
-Stable tag: 2.11.1
+Stable tag: 2.11.2
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -194,6 +194,9 @@ Features:
 
 = 2.11.1 =
 * 新增： 調整程式穩定性。
+
+= 2.11.2 =
+* 修正： 修正 PHP 動態屬性棄用警告 (Deprecated: Creation of dynamic property)，於支付閘道基底類別明確宣告共用屬性並統一子類別繼承結構。
 
 
 == Third-party Resources ==
